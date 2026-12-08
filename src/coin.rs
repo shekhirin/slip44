@@ -6673,7 +6673,7 @@ coins!(
         /// Symbol: XPI
         ///
         /// Coin: Lotus
-        [10605], Lotus, "Lotus", "https://givelotus.org/", XPI, ,
+        [10605], Lotus, "Lotus", "https://lotus.net/", XPI, ,
     ),
     (
         /// Coin type: 11111
